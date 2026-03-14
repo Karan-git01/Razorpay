@@ -21,36 +21,36 @@
                 height="30px">
             </a>
             <!-- nav-items -->
-            <ul class=" flex gap-6">
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+            <ul class="flex gap-6">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Payments</a>
                     <div class=" absolute bottom-0 w-full h-1 bg-blue-500 hidden group-hover:block transition-all duration-200"></div>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Banking</a>
                     <div class=" absolute bottom-0 w-full h-1 bg-blue-500 hidden group-hover:block transition-all duration-200"></div>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Corporate Card</a>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Payroll</a>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Resources</a>
                     <div class=" absolute bottom-0 w-full h-1 bg-blue-500 hidden group-hover:block transition-all duration-200"></div>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Support</a>
                     <div class=" absolute bottom-0 w-full h-1 bg-blue-500 hidden group-hover:block transition-all duration-200"></div>
                 </li>
 
-                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group">
+                <li class=" text-white font-sans py-7 hover:text-blue-500 cursor-pointer transition-all duration-200 relative group hidden lg:block">
                     <a href="#">Pricing</a>
                     <div class=" absolute bottom-0 w-full h-1 bg-blue-500 hidden group-hover:block transition-all duration-200"></div>
                 </li>
@@ -59,13 +59,14 @@
             <div class=" flex gap-6">
                 <img src="./img/india-flag.svg" alt="Indian Flag"
                 width="28px"
-                height="20px">
+                height="20px"
+                class=" hidden lg:block">
 
                 <button class=" py-3 px-5 text-white border-blue-500 border rounded text-sm font-bold cursor-pointer">
                     Log in
                 </button>
 
-                <button class=" py-3 px-4 border rounded text-sm font-bold bg-white text-blue-400 transition-all duration-200 hover:text-blue-600 cursor-pointer flex items-center gap-2">
+                <button class=" py-3 px-4 border rounded text-sm font-bold bg-white text-blue-400 transition-all duration-200 hover:text-blue-600 cursor-pointer flex items-center gap-2 hidden lg:flex">
                     Sign Up
                     <img src="./img/arrow-right.png" alt="Right Arrow" class=" w-4 h-4">
                 </button>
@@ -76,7 +77,7 @@
 
     <!-- Hero Section -->
     <section class=" relative bg-[#02042a]">
-        <div class=" w-10/12 max-w-[1080px] flex flex-row justify-between items-center mx-auto ">
+        <div class=" w-10/12 max-w-[1080px] flex flex-col lg:flex-row justify-between items-center mx-auto ">
             <!-- left part -->
             <div class=" space-y-8">
                 <h1 class=" font-sans font-bold text-[40px] leading-[1.2]  text-white ">Power your finance, grow your business</h1>
@@ -107,11 +108,14 @@
 
         <div class=" relative w-11/12 max-w-[1080px] mx-auto pt-4">
             <!-- heading -->
-            <h2 class=" font-sans font-extrabold text-center text-2xl leading-[1.2] ">Accept Payments with Razorpay Payments Suite</h2>
+            <h2 class=" font-sans font-extrabold text-center text-2xl leading-[1.2] hidden md:block">Accept Payments with Razorpay Payments Suite</h2>
+
+            <h2 class=" font-sans font-extrabold text-center text-3xl leading-[1.2] md:hidden">Explore Razorpay Payments Suite</h2>
+
             <div class=" w-6 h-1 bg-green-400 mx-auto mt-4 mb-6"></div>
 
             <!-- content box -->
-            <div class=" w-full bg-white flex rounded-md relative p-10 py-12 min-h-[520px] border border-gray-300 mt-[70px]">
+            <div class=" w-full bg-white flex rounded-md relative p-10 py-12 min-h-[520px] border border-gray-300 mt-[70px] ">
                 <!-- left section -->
                 <div class=" flex flex-col justify-between w-full ">
                     <h3 class=" font-sans text-[28px] leading-10 font-bold max-w-[500px] ">Supercharge your business with the all-powerful <span class=" text-blue-500">Payment Gateway</span></h3>
@@ -148,22 +152,24 @@
                     </ul>
 
                     <!-- for button and hyperlink -->
-                    <div class=" flex flex-row items-center space-x-4">
-                        <button class=" flex flex-row items-center gap-2 bg-blue-500 text-white rounded-md font-sans font-bold hover:bg-blue-600 transition-all duration-200 py-3 px-5  ">Sign Up Now
+                    <div class=" flex flex-col-reverse md:flex-row items-center space-x-4 ">
+                        <button class=" flex flex-row items-center w-full md:w-fit gap-2 bg-blue-500 text-white rounded-md font-sans font-bold hover:bg-blue-600 transition-all duration-200 py-3 px-5 ">Sign Up Now
                             <i data-feather="chevron-right" class="w-5 h-5 text-white group-hover:text-gray-500 transition-all duration-200"></i>
                         </button>
                         <!-- hyperlink -->
-                        <div class=" cursor-pointer group ">
+                        <div class=" cursor-pointer self-start md:items-center group ">
                             <a href="#" 
                             class=" flex items-center gap-1 font-sans font-bold text-blue-600 group-hover:text-gray-500 transition-all duration-200">Know More 
                             <i data-feather="chevron-right" class="w-5 h-5 text-blue-600 group-hover:text-gray-500 transition-all duration-200"></i></a>
                         </div>
                     </div>
                 </div>
-                <img src="./img/payment-suite.png" alt="" class=" absolute max-w-[600px] right-0 bottom-0">
+                <img src="./img/payment-suite.png" alt="" class=" absolute max-w-[600px] right-0 bottom-0 hidden md:max-w-[400px] lg:max-w-[600px] md:block lg:block">
             </div>
 
-            <div class=" w-full grid grid-cols-3 gap-4 mt-10">
+
+
+            <div class=" w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10 ">
             <!-- Box-1 -->
             <div class=" w-full min-h-[15rem] relative cursor-pointer featureCard">
                 <img src="./img/payment-link-icon.svg" alt=""
@@ -529,34 +535,35 @@
                         </ul>
                 
                         <!-- for button and hyperlink -->
-                        <div class=" flex flex-row w-full items-center space-x-4">
-                            <button
-                                class=" relative flex flex-row items-center gap-2 bg-blue-500 text-white rounded-md font-sans font-bold hover:bg-blue-600 transition-all duration-200 py-[14px] px-[18px] w-[160px]">Sign Up
-                                <div class="w-12 h-[60px] bg-green-400 absolute right-6 skew-x-[20deg] flex justify-center items-center">
-                                    <i data-feather="chevron-right"
-                                    class="w-5 h-5 text-white group-hover:text-gray-500 transition-all duration-200 -skew-x-[20deg]">
-                                    </i>
-                                </div>
-                                
-                            </button>
-                            <!-- hyperlink -->
-                            <div class=" cursor-pointer group ">
-                                <a href="#"
-                                    class=" flex items-center gap-1 font-sans font-bold text-blue-600 group-hover:text-white transition-all duration-200">Know
-                                    More
-                                    <i data-feather="chevron-right"
-                                        class="w-5 h-5 text-blue-600 group-hover:text-gray-500 transition-all duration-200">
-                                    </i>
-                                </a>
+                        <div class=" flex flex-col-reverse md:flex-row w-full items-center space-x-4">
+                          <button
+                            class="relative flex flex-row items-center w-full md:w-[160px] place-content-center md:justify-start gap-2 bg-blue-500 text-white rounded-md font-sans font-bold hover:bg-blue-600 transition-all duration-200 py-[14px] px-[18px] self-stretch">
+                            Sign Up
+                        
+                            <div class="w-12 h-[60px] bg-green-400 absolute right-6 skew-x-[20deg] flex justify-center items-center">
+                              <i data-feather="chevron-right"
+                                class="w-5 h-5 text-white group-hover:text-gray-500 transition-all duration-200 -skew-x-[20deg]">
+                              </i>
                             </div>
+                        
+                          </button>
+                          <!-- hyperlink -->
+                          <div class=" cursor-pointer group ">
+                            <a href="#" class=" flex items-center gap-1 font-sans font-bold text-blue-600 group-hover:text-white transition-all duration-200">Know
+                                  More
+                                <i data-feather="chevron-right"
+                                        class="w-5 h-5 text-blue-600 group-hover:text-gray-500 transition-all duration-200">
+                                </i>
+                            </a>
+                          </div>
                         </div>
                     </div>
                     <!-- background image for content box -->
-                    <img src="./img/buisness-banking.png" alt="" loading="lazy" class=" absolute max-w-[600px] right-0 bottom-0">
+                    <img src="./img/buisness-banking.png" alt="" loading="lazy" class=" absolute max-w-[600px] right-0 bottom-0 hidden md:max-w-[400px] lg:max-w-[600px] md:block lg:block">
                 </div>
 
                 <!-- card box -->
-                <div class=" grid grid-cols-3 w-full gap-4 my-14">
+                <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full gap-4 my-14">
                     <!-- box-1 -->
                     <div class=" w-full min-h-[15rem] relative cursor-pointer featureCard2">
                         <img src="./img/current-icon.svg" alt=""
@@ -718,7 +725,7 @@
                 </div>
 
                 <!-- demo box -->
-                <div class=" flex flex-row w-full items-center justify-evenly border border-slate-700 mb-24 gap-y-6 p-8 relative rounded-md">
+                <div class=" w-full items-center justify-evenly border border-slate-700 mb-24 gap-y-6 p-8 relative rounded-md hidden md:flex md:flex-col lg:flex lg:flex-row md:block">
                     <p class=" font-sans text-white text-xl">Check out the live demo to learn how RazorpayX works. 
                         <span class=" font-bold">No sign-up required!</span>
                     </p>
@@ -745,7 +752,7 @@
             <img src="./img/feature-section1-dottedrows.png" alt="" class=" absolute w-[233px] left-[300px] -top-[6rem] z-10">
             <img src="./img/feature-section1-dottedrows.png" alt="" class=" absolute w-[233px] -right-[3.5rem] -top-[6rem] z-10">
 
-            <div class=" w-full grid grid-cols-3 gap-y-10 gap-x-4 relative z-[100]">
+            <div class=" w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-10 gap-x-4 relative z-[100]">
                 <!-- item 1 -->
                 <div class=" relative flex items-center z-0">
                     <h2 class=" text-[#02042a] font-sans font-extrabold text-4xl leading-[3.375rem] ">New in the
@@ -817,7 +824,7 @@
             <p class=" font-sans text-center mx-auto text-white max-w-[450px] ">Empower your business with all the right tools to accept online payments and provide the best customer experience</p>
 
             <!-- grid -->
-            <div class=" grid grid-cols-4 gap-[2rem] mt-8">
+            <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[2rem] mt-8">
                 <!-- card 1 -->
                 <div>
                     <img src="./img/instant-activation-icon.svg" alt="">
@@ -872,9 +879,9 @@
 
     <!-- join razorpay section -->
     <section class=" bg-[#f5f8fe] relative pt-40 pb-12 -mt-[200px] -z-[100] ">
-        <div class=" relative w-11/12 max-w-[1080px] mx-auto pt-4 flex flex-row">
+        <div class=" relative w-11/12 max-w-[1080px] mx-auto pt-4 flex flex-col md:flex-row ">
             <!-- left part -->
-            <div class=" flex flex-col justify-center max-w-[calc(100%-500px)]">
+            <div class=" flex flex-col justify-center w-full md:max-w-[calc(100%-500px)]">
                 <h2 class=" font-sans font-bold text-2xl text-blue-950">Join the 50,00,000+ businesses using Razorpay</h2>
                 <div class=" w-6 h-1 bg-green-500 my-4 mb-10"></div>
                 <p class=" font-sans opacity-80">
@@ -886,7 +893,7 @@
             </div>
             
             <!-- right part  -->
-            <div class=" relative h-[500px] w-[500px] overflow-hidden">
+            <div class=" relative h-[500px] w-[500px] overflow-hidden mx-auto ">
                 <div class=" absolute w-full h-[150px] top-0 z-50" style="background: linear-gradient(180deg, #f4f8ff, #fff0);">
 
                 </div>
@@ -928,20 +935,20 @@
             </button>
     
             <!-- main content -->
-            <div class=" flex flex-row max-w-[960px] items-center mx-auto my-20 space-x-[10rem]">
+            <div class=" flex flex-col xl:flex-row max-w-[960px] items-center mx-auto my-20 space-x-[10rem]">
                 <!-- left image -->
                 <img src="./img/testimonial.jpg" alt="" loading="lazy" height="320px" width="320px"
                 class=" rounded-md">
     
                 <!-- right image -->
-                <div class=" max-w-[400px] ">
+                <div class=" max-w-[400px] flex flex-col ">
                     <img src="./img/quotes.svg" alt="" loading="lazy" width="35px" height="40px" class=" -mb-2">
-                    <p class=" font-sans text-3xl font-extralight">
+                    <p class=" font-sans text-3xl font-extralight xl:order-1 ">
                         Readymade Closed Wallet Solution For Quick Refunds
                     </p>
-                    <a href="#" class=" text-gray-500 italic underline">Learn More</a>
-                    <h3 class=" font-sans font-extrabold text-2xl">Lorem Ipsum</h3>
-                    <p class=" font-sans font-medium">CEO, XYZ Engineering Company</p>
+                    <a href="#" class=" text-gray-500 italic underline xl:order-1 ">Learn More</a>
+                    <h3 class=" font-sans font-extrabold text-2xl -order-1 xl:order-1 ">Lorem Ipsum</h3>
+                    <p class=" font-sans font-medium xl:order-1 ">CEO, XYZ Engineering Company</p>
                     <img src="./img/fake-company-logo.png" alt="" loading="lazy" width="80px" height="40px">
                 </div>
             </div>
@@ -990,12 +997,12 @@
 
                 <button class=" min-w-[32px] font-sans text-sm font-bold bg-white text-blue-300 border flex rounded-sm items-center hover:text-blue-500 transition-all duration-200 py-3 px-4 place-self-start">
                     Sign Up
-                    <img src="./img/arrow-right.png" alt="Right Arrow" class=" w-4 h-4 mx-[10px]">
+                    <img src="./img/arrow-right.png" alt="Right Arrow" class=" w-4 h-4 mx-[10px] ">
                 </button>
             </div>
 
             <!-- right side -->
-            <img src="./img/ctaImg.svg" alt="" loading="lazy" width="240px" height="282px" class=" mt-16 pt-2">
+            <img src="./img/ctaImg.svg" alt="" loading="lazy" width="240px" height="282px" class=" mt-16 pt-2 hidden lg:block ">
 
         </div>
     </section>
@@ -1396,14 +1403,6 @@
         </div>
       </div>
     </footer>
-
-
-
-    
-
-
-
-
 
     <script>
         feather.replace();
